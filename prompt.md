@@ -1,4 +1,4 @@
-# Prompt for Codex
+# Prompt
 
 Work in this folder. It contains `starter.py`, `recipes.json` and `memory-design.md`.
 
